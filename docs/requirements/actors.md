@@ -1,43 +1,27 @@
 # Actores del sistema
 
+Los roles internos se basan en los roles del MVP (`admin`, `recepcion`, `cajero` y `limpieza`). El huésped usa el sitio público y no necesita una cuenta de personal.
+
 ## Administrador
 
-Usuario autorizado con responsabilidad de configurar las reglas comerciales del hotel.
+Gestiona la configuración operativa del hotel, usuarios y permisos, tipos de habitación, habitaciones e inventario. La definición de tarifas especiales se relaciona con HU-011 y requiere confirmar las reglas de negocio.
 
-Responsabilidades relacionadas con las historias documentadas:
+## Recepcionista
 
-- Definir tarifas especiales por temporada o evento.
-- Gestionar habitaciones e inventario.
-- Configurar las políticas que corresponda.
+Gestiona la operación de reservas y habitaciones: revisa solicitudes, confirma o cancela reservas, consulta disponibilidad y registra check-in.
 
-## Recepcionista / Personal autorizado
+## Cajero
 
-Usuario operativo encargado de atender reservas y estancias.
+Consulta estadías y saldos, administra cargos y pagos y completa operaciones de caja relacionadas con la estadía.
 
-Responsabilidades relacionadas con las historias documentadas:
+## Personal de limpieza
 
-- Registrar reservas asociadas a huésped, habitación y fechas.
-- Verificar disponibilidad.
-- Cancelar reservas autorizadas.
-- Liberar habitaciones al confirmar una cancelación.
+Gestiona tareas operativas de habitaciones y apoya la preparación del inventario.
 
 ## Huésped
 
-Entidad o cliente cuya reserva queda registrada en el sistema.
-
-Responsabilidades relacionadas:
-
-- Ser identificado mediante un registro válido.
-- Estar asociado a una reserva.
+Usuario externo que consulta disponibilidad, envía una solicitud de reserva y consulta su estado desde el canal público.
 
 ## Sistema
 
-Componente automatizado que aplica las reglas de negocio.
-
-Responsabilidades relacionadas:
-
-- Calcular tarifas por fecha.
-- Validar disponibilidad y solapamientos.
-- Generar identificadores únicos de reserva.
-- Cambiar estados.
-- Liberar inventario al cancelar una reserva.
+Aplica reglas automáticas de fechas, capacidad y disponibilidad; impide solapamientos, mantiene los estados de reserva y comunica la información entre el sitio público, la consola del personal y la API.
