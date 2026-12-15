@@ -1,8 +1,12 @@
 # Plan del Sprint 01
 
+**Estado:** Completado
+
+**Duración de referencia:** 2 semanas (propuesta; fechas del equipo no registradas)
+
 ## Objetivo
 
-Completar y estabilizar el registro de reservas.
+Entregar el flujo mínimo de registro y consulta de reservas.
 
 ## Historias seleccionadas
 
@@ -10,11 +14,21 @@ Completar y estabilizar el registro de reservas.
 
 ## Tareas
 
-- Mantener validación de fechas.
-- Mantener identificación de huésped y habitación.
-- Mantener detección de solapamientos.
-- Mantener generación de localizador.
-- Mantener trazabilidad del estado de la reserva.
+- [x] Validar que la salida sea posterior a la entrada.
+- [x] Asociar la reserva al huésped y a la habitación.
+- [x] Rechazar fechas solapadas para la misma habitación.
+- [x] Generar un identificador de seguimiento.
+- [x] Mantener estados de reserva y permitir reservas contiguas.
+- [x] Añadir pruebas de integración para creación y validaciones.
+
+## Incremento entregado
+
+El API permite registrar y consultar reservas, rechaza huéspedes inexistentes, fechas inválidas y solapamientos, y permite reutilizar la habitación cuando la reserva previa está cancelada.
+
+## Evidencia
+
+- Pruebas API: `mvp_SGH/apps/api/app/modules/reservas/tests/test_reservas_api.py`
+- Validación de sprint: ejecutar `python -m pytest -q app/modules/reservas/tests/test_reservas_api.py` desde `mvp_SGH/apps/api`.
 
 ## Definition of Done
 

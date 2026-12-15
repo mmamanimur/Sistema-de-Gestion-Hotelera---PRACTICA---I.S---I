@@ -13,6 +13,6 @@ Una historia está lista cuando cumple:
 
 Estado actual:
 
-- HU-013 cumple la mayoría de criterios y puede iniciar.
-- HU-011 requiere confirmar la prioridad entre tarifas solapadas.
-- HU-016 requiere confirmar plazos y porcentajes de penalidad.
+- HU-013 tiene implementación y pruebas de API existentes.
+- HU-011 tiene reglas iniciales documentadas; falta implementar y probar el cálculo de temporada.
+- HU-016 tiene una política inicial documentada; falta confirmar la hora de check-in y desarrollar el cálculo y registro del cargo.
