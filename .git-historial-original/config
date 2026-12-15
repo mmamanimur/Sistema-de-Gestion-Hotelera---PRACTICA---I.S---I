@@ -1,0 +1,17 @@
+[core]
+	repositoryformatversion = 0
+	filemode = false
+	bare = false
+	logallrefupdates = true
+	symlinks = false
+	ignorecase = true
+[remote "origin-original"]
+	url = https://github.com/jhosep-unjbg/SIGH-Sumaq_Ing_software1.git
+	fetch = +refs/heads/*:refs/remotes/origin-original/*
+[branch "main"]
+	remote = nuevo
+	vscode-merge-base = origin/main
+	merge = refs/heads/main
+[remote "nuevo"]
+	url = https://github.com/mmamanimur/Sistema-de-Gestion-Hotelera---PRACTICA---I.S---I.git
+	fetch = +refs/heads/*:refs/remotes/nuevo/*

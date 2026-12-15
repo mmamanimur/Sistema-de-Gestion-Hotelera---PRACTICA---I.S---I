@@ -1,0 +1,23 @@
+name: Tarea técnica
+description: Registrar una tarea necesaria para implementar una historia
+title: "[TAREA] "
+labels:
+  - task
+body:
+  - type: textarea
+    id: descripcion
+    attributes:
+      label: Descripción
+    validations:
+      required: true
+  - type: input
+    id: historia
+    attributes:
+      label: Historia relacionada
+      placeholder: HU-013
+  - type: textarea
+    id: resultado
+    attributes:
+      label: Resultado esperado
+    validations:
+      required: true

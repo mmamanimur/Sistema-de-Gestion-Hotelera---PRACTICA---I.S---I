@@ -1,0 +1,32 @@
+services:
+  db:
+    image: postgres:16
+    env_file: ../../.env
+    volumes: [pgdata:/var/lib/postgresql/data]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $$POSTGRES_USER -d $$POSTGRES_DB"]
+      interval: 5s
+      retries: 10
+  api:
+    build: ../../apps/api
+    env_file: ../../.env
+    environment: {TZ: America/Lima}
+    depends_on: {db: {condition: service_healthy}}
+  web:
+    image: nginx:1.27-alpine
+    ports: ["${WEB_BIND:-0.0.0.0:8083}:80"]
+    volumes:
+      - ../../apps/web-personal/index.html:/usr/share/nginx/html/index.html:ro
+      - ../../apps/web-personal/nginx.conf:/etc/nginx/conf.d/default.conf:ro
+      - ../../apps/web-personal/assets:/usr/share/nginx/html/assets:ro
+    depends_on: [api]
+  web-huespedes:
+    image: nginx:1.27-alpine
+    ports: ["0.0.0.0:8082:80"]
+    volumes:
+      - ../../apps/web-huespedes/index.html:/usr/share/nginx/html/index.html:ro
+      - ../../apps/web-huespedes/nginx.conf:/etc/nginx/conf.d/default.conf:ro
+      - ../../apps/web-huespedes/assets:/usr/share/nginx/html/assets:ro
+    depends_on: [api]
+volumes: {pgdata: {}}
+

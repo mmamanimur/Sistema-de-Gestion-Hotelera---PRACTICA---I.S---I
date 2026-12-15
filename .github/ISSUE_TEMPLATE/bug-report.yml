@@ -1,0 +1,24 @@
+name: Reporte de defecto
+description: Reportar un comportamiento incorrecto
+title: "[BUG] "
+labels:
+  - bug
+body:
+  - type: textarea
+    id: descripcion
+    attributes:
+      label: Descripción del defecto
+    validations:
+      required: true
+  - type: textarea
+    id: reproduccion
+    attributes:
+      label: Pasos para reproducir
+    validations:
+      required: true
+  - type: textarea
+    id: resultado
+    attributes:
+      label: Resultado observado y esperado
+    validations:
+      required: true

@@ -1,0 +1,54 @@
+name: Historia de usuario
+description: Registrar una historia con criterios de aceptación y escenarios de prueba
+title: "[HU-XXX] "
+labels:
+  - user-story
+body:
+  - type: textarea
+    id: historia
+    attributes:
+      label: Historia de Usuario
+      value: |
+        Como
+        Quiero
+        Para
+    validations:
+      required: true
+  - type: textarea
+    id: criterios
+    attributes:
+      label: Criterios de Aceptación
+      description: Enumera los criterios CA1, CA2, etc.
+    validations:
+      required: true
+  - type: textarea
+    id: escenarios
+    attributes:
+      label: Escenarios de Prueba
+    validations:
+      required: true
+  - type: textarea
+    id: tareas
+    attributes:
+      label: Tareas de Desarrollo
+      value: |
+        - Crear pruebas RED
+        - Implementar GREEN
+        - Refactorizar REFACTOR
+        - Abrir Pull Request vinculado
+  - type: input
+    id: epica
+    attributes:
+      label: Épica
+  - type: input
+    id: rf
+    attributes:
+      label: RF Origen
+  - type: dropdown
+    id: prioridad
+    attributes:
+      label: Prioridad
+      options:
+        - Must Have (P1)
+        - Should Have (P2)
+        - Could Have (P3)

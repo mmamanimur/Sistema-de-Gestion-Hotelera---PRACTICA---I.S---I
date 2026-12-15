@@ -1,0 +1,16 @@
+# pack-refs with: peeled fully-peeled sorted 
+472f9f6842911366d041dc764fa02ef43f0ab7d6 refs/remotes/origin-original/Repositorio-Huespedes
+43d75d2b8b9ed90d391aff470d161de9577ef82b refs/remotes/origin-original/develop
+465a83574c22ccbbbe6127cee738f0ff6afd2114 refs/remotes/origin-original/docs/alinear-readme-mvp-fastapi
+926ae7d829f13beaf14015fe15b8699804c00eca refs/remotes/origin-original/feat/integrante-1-factores-1-2-12
+058bbd8b3c45d4cd90ce4f998cf72b5b3494472f refs/remotes/origin-original/feat/m1-external-config
+1ddebc949c0066d0e1f6f8193c97eda95987f830 refs/remotes/origin-original/feat/m2-postgres-persistence
+86dd48ba7cad5104541556b0d193a109fbf3128c refs/remotes/origin-original/feat/m3-operational-logging
+a57efc46f186a30e67ad4afc3cdbef3f6de8cb5e refs/remotes/origin-original/feat/reservas-validar-huesped
+ecf74c2a34bd27c66341c3b4bdc91ecd23405db2 refs/remotes/origin-original/feature/Hugo-config-servicios
+385b83814bb7fd54f84e915bd1635f9617ebf131 refs/remotes/origin-original/fix/api-dependencies
+4b4c245b1adcf53281f8f2a7ae1b3d214e7e46c8 refs/remotes/origin-original/fix/docker-startup-config
+3b65ee60aa67f73dfb4d2166cda40b9445ebfbb7 refs/remotes/origin-original/jhosep
+f3b3655cdcba1172dbe8514ed4ac62a0b8b3f69f refs/remotes/origin-original/main
+add4ee8c9baeee2b02dab00bc630a0f83f20eb21 refs/remotes/origin-original/marco
+d0cf23fe783fabef045c297160b94a692ed94fb0 refs/remotes/origin-original/test/reservas-pruebas

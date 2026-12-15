@@ -1,0 +1,15 @@
+name: Gherkin documentation validation
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+
+jobs:
+  validate-gherkin:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate feature files exist
+        run: test -f tests/features/reservas.feature
